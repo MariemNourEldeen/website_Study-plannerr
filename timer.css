@@ -1,0 +1,55 @@
+/* ===== TIMER PAGE ===== */
+.timer-page {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f7fb;
+  text-align: center;
+}
+
+/* Navbar */
+.timer-page .nav {
+  padding: 20px;
+}
+
+/* Container */
+.timer-container {
+  margin-top: 80px;
+}
+
+/* Time */
+#time {
+  font-size: 70px;
+  margin: 30px 0;
+  color: #333;
+}
+
+/* Buttons */
+.buttons button {
+  padding: 12px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #6c63ff;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.buttons button:hover {
+  background: #574fd6;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: white;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+a{
+    text-decoration: none;
+}
